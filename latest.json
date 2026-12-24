@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.7.0",
- "manifest": "m/1.7.0.json.zst",
- "sha": "54da7535ed32f8e528187b67cc530e46a8ca8001874263f09b0ad89c6daf5a2c",
+ "ver": "1.8.0",
+ "manifest": "m/1.8.0.json.zst",
+ "sha": "13b4966838aa7ef3f5d9e7fc9341dfc4d20627672b4f308b164fbd1cde696cc3",
  "news": [
+  {
+   "ver": "1.8.0",
+   "title": "Gió nâng và đèn trời",
+   "date": "24.12.2026",
+   "notes": [
+    "Dù hoa: đang trên không bấm Cách lần nữa để lượn. 64 bông hoa gió sẽ thổi bạn lên cao.",
+    "Phím G: viết lời ước, thả đèn trời. Hai người cùng thả thì hai đèn quấn quýt bay cùng.",
+    "Câu cá có cần, dây, phao và màn giằng co. Đêm vẽ lại với sao dày, trăng soi nước, đom đóm."
+   ]
+  },
   {
    "ver": "1.7.0",
    "title": "Cài một lần, chơi mãi",
