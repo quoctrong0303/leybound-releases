@@ -1,0 +1,53 @@
+{
+ "format": 1,
+ "ver": "1.7.0",
+ "manifest": "m/1.7.0.json.zst",
+ "sha": "54da7535ed32f8e528187b67cc530e46a8ca8001874263f09b0ad89c6daf5a2c",
+ "news": [
+  {
+   "ver": "1.7.0",
+   "title": "Cài một lần, chơi mãi",
+   "date": "24.12.2026",
+   "notes": [
+    "Màn hình chào mới: vào game, cập nhật và đọc tin ở cùng một chỗ.",
+    "Game tự tìm bản mới. Bấm Cập nhật là game tải phần thay đổi, cài rồi mở lại.",
+    "Nhân vật và cài đặt được giữ nguyên. Bản mới trục trặc thì game tự quay về bản cũ."
+   ]
+  },
+  {
+   "ver": "1.6.0",
+   "title": "Khoảnh khắc hai người",
+   "notes": [
+    "Phím T: tám biểu cảm. Hai người đứng gần làm cùng một kiểu thì tim đôi nở giữa hai người.",
+    "Phím P: chụp ảnh với nắng hoàng hôn, khung hoa đào hoặc khung ảnh lấy liền.",
+    "Tự hạ đồ họa khi máy đuối. Ghì vào bồn hoa thấp thì tự nhảy qua."
+   ]
+  },
+  {
+   "ver": "1.5.0",
+   "title": "Nhịp chiến đấu",
+   "notes": [
+    "Né khéo đúng lúc đòn sắp chạm: thời gian chậm lại, đánh mạnh hơn trong 3 giây.",
+    "Phá thế trùm để trùm choáng. Trúng đòn thì nháy đỏ.",
+    "Sông, biển và mây vẽ lại. Thỏ đồng hành biết dò rương."
+   ]
+  },
+  {
+   "ver": "1.4.0",
+   "title": "Chiêu thức vẽ tay",
+   "notes": [
+    "Hiệu ứng của cả 48 chiêu được vẽ lại cùng nét với nhân vật.",
+    "Tung chiêu nối nhau thì lụa hoa quấn quanh người."
+   ]
+  },
+  {
+   "ver": "1.3.0",
+   "title": "Khu vườn hồng",
+   "notes": [
+    "Góc nhìn khu vườn từ trên cao, tông hồng sáng.",
+    "Nhân vật 2.5D với 8 kiểu tóc và 5 nét mặt.",
+    "15 bản nhạc viết lại, thêm nhạc đêm và nhạc khi ngồi nghỉ."
+   ]
+  }
+ ]
+}
