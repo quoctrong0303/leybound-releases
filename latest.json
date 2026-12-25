@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.8.0",
- "manifest": "m/1.8.0.json.zst",
- "sha": "13b4966838aa7ef3f5d9e7fc9341dfc4d20627672b4f308b164fbd1cde696cc3",
+ "ver": "1.9.0",
+ "manifest": "m/1.9.0.json.zst",
+ "sha": "4340702497a70300fe5b1ac4cb861a741828e7b70d23ab2de3249546071b8d17",
  "news": [
+  {
+   "ver": "1.9.0",
+   "title": "Ống kính mới",
+   "date": "25.12.2026",
+   "notes": [
+    "Máy quay viết lại: đổi góc thì lướt sang, chạy và nhảy êm hơn, trò chuyện có khung hình riêng.",
+    "Tuyệt kỹ có nhịp máy lùi lấy đà rồi ập vào. Giữ chuột giữa kéo dọc để nghiêng máy.",
+    "Bóng mây trôi trên đồng, dương xỉ trong rừng, hậu cảnh mờ nhẹ và nét mực sạch hơn."
+   ]
+  },
   {
    "ver": "1.8.0",
    "title": "Gió nâng và đèn trời",
