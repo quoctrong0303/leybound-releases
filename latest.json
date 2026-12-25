@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.12.0",
- "manifest": "m/1.12.0.json.zst",
- "sha": "6ee11ae1ebae5cb29723f06360d4b381d04f48b3b831ccfcffd9f6e83a9dc482",
+ "ver": "1.13.0",
+ "manifest": "m/1.13.0.json.zst",
+ "sha": "e171edb69880937dd099457004e3de3ea9c0fb54c41f1477872a5cb9d7829d52",
  "news": [
+  {
+   "ver": "1.13.0",
+   "title": "Mùa tuyết hồng",
+   "date": "25.12.2026",
+   "notes": [
+    "Vùng tuyết vẽ lại: đụn tuyết mềm, hạt lấp lánh, ụ tuyết đội quả mọng.",
+    "Người tuyết, thỏ tuyết, mèo tuyết đứng quanh Pháo Đài Hàn Sơn. Tìm cặp thỏ mèo phía đông pháo đài để chụp ảnh đôi nhé.",
+    "Phòng trong hầm trải thảm hoa, rêu, lá thu hay tuyết, trên đầu chăng dây đèn hoa."
+   ]
+  },
   {
    "ver": "1.12.0",
    "title": "Hầm ngục trên mây",
