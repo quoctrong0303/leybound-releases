@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.15.0",
- "manifest": "m/1.15.0.json.zst",
- "sha": "d98c7cef29c0c0293d13edac54f9eb6e435b7bf3fe1067a493eedb68588ce58d",
+ "ver": "1.16.0",
+ "manifest": "m/1.16.0.json.zst",
+ "sha": "8ef3ee234b9d26c89fe9da5c8f3724b4e6115a135d2539d65ab67c67621dda81",
  "news": [
+  {
+   "ver": "1.16.0",
+   "title": "Chiêu thức đồng quê",
+   "date": "25.12.2026",
+   "notes": [
+    "Hai mươi chiêu cơ bản vẽ lại: trâu non húc, rùa vàng đỡ đòn, gà trống gáy gọi mặt trời, thương tre, cóc gọi sét, hổ gầm.",
+    "Đàn én bay kèm mũi tên, hoa bắt mồi biết nhai, mèo trăng vồ, cổng trăng dịch chuyển và rồng lửa con.",
+    "Chiêu nào cũng có lấy đà, cao trào và dư âm rõ ràng. Biểu tượng kỹ năng vẽ mới theo từng linh vật."
+   ]
+  },
   {
    "ver": "1.15.0",
    "title": "Đêm hoa đăng",
@@ -111,14 +121,6 @@
     "Né khéo đúng lúc đòn sắp chạm: thời gian chậm lại, đánh mạnh hơn trong 3 giây.",
     "Phá thế trùm để trùm choáng. Trúng đòn thì nháy đỏ.",
     "Sông, biển và mây vẽ lại. Thỏ đồng hành biết dò rương."
-   ]
-  },
-  {
-   "ver": "1.4.0",
-   "title": "Chiêu thức vẽ tay",
-   "notes": [
-    "Hiệu ứng của cả 48 chiêu được vẽ lại cùng nét với nhân vật.",
-    "Tung chiêu nối nhau thì lụa hoa quấn quanh người."
    ]
   }
  ]
