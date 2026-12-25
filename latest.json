@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.9.0",
- "manifest": "m/1.9.0.json.zst",
- "sha": "4340702497a70300fe5b1ac4cb861a741828e7b70d23ab2de3249546071b8d17",
+ "ver": "1.10.0",
+ "manifest": "m/1.10.0.json.zst",
+ "sha": "9cca0184ab78886dd57a8fe11b317247ed51f820cc3ffb79b702391ae8ad0e1f",
  "news": [
+  {
+   "ver": "1.10.0",
+   "title": "Linh vật xuống phố",
+   "date": "25.12.2026",
+   "notes": [
+    "20 chiêu mới: múa lân, voi trận, rồng sét, đàn hạc, cáo gió, thỏ tuyết, cá chép lửa, cực quang…",
+    "Mỗi nhánh có thêm một tuyệt kỹ để chọn. Linh vật vẽ tay chạy, nhảy, bay ngay trong cảnh.",
+    "Thêm 6 điểm kỹ năng tới cấp 40. Nhân vật cũ được bù điểm khi vào thế giới."
+   ]
+  },
   {
    "ver": "1.9.0",
    "title": "Ống kính mới",
