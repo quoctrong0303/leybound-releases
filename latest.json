@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.11.0",
- "manifest": "m/1.11.0.json.zst",
- "sha": "9b42d08528a391beaf52672e0b31aba80bf3d44553f8b1f01816aef173055452",
+ "ver": "1.12.0",
+ "manifest": "m/1.12.0.json.zst",
+ "sha": "6ee11ae1ebae5cb29723f06360d4b381d04f48b3b831ccfcffd9f6e83a9dc482",
  "news": [
+  {
+   "ver": "1.12.0",
+   "title": "Hầm ngục trên mây",
+   "date": "25.12.2026",
+   "notes": [
+    "Hầm ngục nay lơ lửng giữa biển mây vẽ tay, quanh hầm là những hòn đảo nhỏ mang cây hoa, nấm khổng lồ và pha lê.",
+    "Cổng vào hầm thành cổng trăng: vòng đá phủ hoa leo, trong lòng cổng là trời sao và mây hồng.",
+    "Pha lê, hoa gió vẽ lại; nhân vật có viền nắng theo hướng mặt trời."
+   ]
+  },
   {
    "ver": "1.11.0",
    "title": "Bước vào tranh",
