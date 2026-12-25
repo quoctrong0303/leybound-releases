@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.10.0",
- "manifest": "m/1.10.0.json.zst",
- "sha": "9cca0184ab78886dd57a8fe11b317247ed51f820cc3ffb79b702391ae8ad0e1f",
+ "ver": "1.11.0",
+ "manifest": "m/1.11.0.json.zst",
+ "sha": "9b42d08528a391beaf52672e0b31aba80bf3d44553f8b1f01816aef173055452",
  "news": [
+  {
+   "ver": "1.11.0",
+   "title": "Bước vào tranh",
+   "date": "25.12.2026",
+   "notes": [
+    "Cây cối vẽ lại từng bông hoa, từng chiếc lá. Thông, đá, thân cây cũng thành nét cọ.",
+    "Trời trong, mây trắng hồng, mặt nước có lưới nắng uốn lượn, bóng râm trên cỏ ngả tím.",
+    "Nét mượt hơn, thảm cỏ sạch hơn, sân đấu Thiên Đô có cát vườn thiền. Vào game nhanh hơn."
+   ]
+  },
   {
    "ver": "1.10.0",
    "title": "Linh vật xuống phố",
