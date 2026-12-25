@@ -1,9 +1,19 @@
 {
  "format": 1,
- "ver": "1.13.0",
- "manifest": "m/1.13.0.json.zst",
- "sha": "e171edb69880937dd099457004e3de3ea9c0fb54c41f1477872a5cb9d7829d52",
+ "ver": "1.14.0",
+ "manifest": "m/1.14.0.json.zst",
+ "sha": "49ea7e4970bb55253736a0a6d18b308cb234ab275f5ecc52fccd6d9e2044a2d9",
  "news": [
+  {
+   "ver": "1.14.0",
+   "title": "Tuyệt Hợp",
+   "date": "25.12.2026",
+   "notes": [
+    "Tuyệt Hợp: bộ mười chiêu lớn cho hai người, mỗi cặp nghề một chiêu riêng. Đánh đầy thanh đôi tim rồi bấm Z, bạn đồng đội bấm theo là hai chiêu hoà làm một.",
+    "Bấm vào nhiệm vụ là nhân vật tự đi, tự đánh, tự trả nhiệm vụ và nhận việc kế tiếp. Chạm phím di chuyển để tự chơi lại.",
+    "Trời kỳ ảo: đôi cá voi mây bơi quanh lục địa, cá voi con lượn trên đầu bạn, sứa trời lúc đêm về và cây thế giới nơi chân trời."
+   ]
+  },
   {
    "ver": "1.13.0",
    "title": "Mùa tuyết hồng",
