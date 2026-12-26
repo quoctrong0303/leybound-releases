@@ -1,9 +1,21 @@
 {
  "format": 1,
- "ver": "1.17.0",
- "manifest": "m/1.17.0.json.zst",
- "sha": "c5efc3e38e3bc469fc6708aa82566ae5a2482bcb25062a44e40a911516cd3c09",
+ "ver": "1.18.0",
+ "manifest": "m/1.18.0.json.zst",
+ "sha": "97a9164f53c368fbadc75ddd5df82ae43b8f3f8409320bca5f18576d3d9be2bc",
  "news": [
+  {
+   "ver": "1.18.0",
+   "title": "Du Hí",
+   "date": "26.12.2026",
+   "notes": [
+    "Thuyền Mây: bấm N ở ngoài trời để gọi thuyền, bay qua làng, đồng hoa, núi tuyết và biển. Trên thuyền không có đánh nhau, chỉ có gió và nhạc.",
+    "Mười sáu thắng cảnh trên trời: quán trà lưng mây, hải đăng, cối xay gió, vườn đèn lồng, xích đu bên thác. Mỗi nơi một câu thơ và một con dấu.",
+    "Rủ người thương ngồi cạnh. Hai người cùng ghé thì con dấu thành hình trái tim.",
+    "Bốn con thuyền để sưu tập: Hoa Đào, Thuyền Giấy, Trăng Khuyết và Cá Voi Con.",
+    "Bản nhạc mới cho những chuyến bay, hạc giấy bay theo ban ngày, cá sao bơi theo ban đêm."
+   ]
+  },
   {
    "ver": "1.17.0",
    "title": "Vườn Mây",
@@ -115,15 +127,6 @@
     "Màn hình chào mới: vào game, cập nhật và đọc tin ở cùng một chỗ.",
     "Game tự tìm bản mới. Bấm Cập nhật là game tải phần thay đổi, cài rồi mở lại.",
     "Nhân vật và cài đặt được giữ nguyên. Bản mới trục trặc thì game tự quay về bản cũ."
-   ]
-  },
-  {
-   "ver": "1.6.0",
-   "title": "Khoảnh khắc hai người",
-   "notes": [
-    "Phím T: tám biểu cảm. Hai người đứng gần làm cùng một kiểu thì tim đôi nở giữa hai người.",
-    "Phím P: chụp ảnh với nắng hoàng hôn, khung hoa đào hoặc khung ảnh lấy liền.",
-    "Tự hạ đồ họa khi máy đuối. Ghì vào bồn hoa thấp thì tự nhảy qua."
    ]
   }
  ]
