@@ -1,9 +1,21 @@
 {
  "format": 1,
- "ver": "1.16.0",
- "manifest": "m/1.16.0.json.zst",
- "sha": "8ef3ee234b9d26c89fe9da5c8f3724b4e6115a135d2539d65ab67c67621dda81",
+ "ver": "1.17.0",
+ "manifest": "m/1.17.0.json.zst",
+ "sha": "c5efc3e38e3bc469fc6708aa82566ae5a2482bcb25062a44e40a911516cd3c09",
  "news": [
+  {
+   "ver": "1.17.0",
+   "title": "Vườn Mây",
+   "date": "26.12.2026",
+   "notes": [
+    "Một hòn đảo trên mây của riêng bạn: gieo hạt, tưới nước, hái hoa, bày xích đu và đèn lồng. Bấm H để lên vườn.",
+    "Mời người thương sang chăm chung. Tưới giúp nhau thì cây lớn nhanh hơn, ngồi chung xích đu và viết sổ lưu bút.",
+    "Mười ba chiêu có linh vật mới: heo đất bổ nhào, chuột chũi trồi lên, trống đồng ba hồi, cừu mây gọi sét, gà lửa phá vỏ trứng.",
+    "Mười một nhiệm vụ phụ mới ở sa mạc, núi tuyết và vùng tro. Truyện nửa sau liền mạch hơn, bớt phải luyện quái.",
+    "Tám nhánh nghề cân sức hơn, đấu trường không còn gục vì một chiêu."
+   ]
+  },
   {
    "ver": "1.16.0",
    "title": "Chiêu thức đồng quê",
@@ -112,15 +124,6 @@
     "Phím T: tám biểu cảm. Hai người đứng gần làm cùng một kiểu thì tim đôi nở giữa hai người.",
     "Phím P: chụp ảnh với nắng hoàng hôn, khung hoa đào hoặc khung ảnh lấy liền.",
     "Tự hạ đồ họa khi máy đuối. Ghì vào bồn hoa thấp thì tự nhảy qua."
-   ]
-  },
-  {
-   "ver": "1.5.0",
-   "title": "Nhịp chiến đấu",
-   "notes": [
-    "Né khéo đúng lúc đòn sắp chạm: thời gian chậm lại, đánh mạnh hơn trong 3 giây.",
-    "Phá thế trùm để trùm choáng. Trúng đòn thì nháy đỏ.",
-    "Sông, biển và mây vẽ lại. Thỏ đồng hành biết dò rương."
    ]
   }
  ]
