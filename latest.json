@@ -1,9 +1,22 @@
 {
  "format": 1,
- "ver": "1.19.0",
- "manifest": "m/1.19.0.json.zst",
- "sha": "6742d8c9fabfce1353f91e3693a529b2bfb6d23104e17cf53f7cef23f25e4262",
+ "ver": "1.20.0",
+ "manifest": "m/1.20.0.json.zst",
+ "sha": "f5fdc6698a28fde57616a2bd7a282e1c5844fdfa10953a074058c03d3b3e7b61",
  "news": [
+  {
+   "ver": "1.20.0",
+   "title": "Ảnh Đôi",
+   "date": "26.12.2026",
+   "notes": [
+    "Bảy dáng chụp cho hai người: nắm tay, ôm nhau, nâng tim, tựa đầu, tựa lưng, tặng hoa và cõng nhau. Bấm P, chọn dáng để rủ người đứng cạnh.",
+    "Dải bốn tấm như ở buồng chụp ảnh: chụp liền bốn dáng, ghép thành một dải hồng có tên hai người và ngày.",
+    "Hẹn giờ ba giây, hai máy cùng đếm và cùng chụp.",
+    "Dán tim, hoa, vương miện lên ảnh, viết thêm lời của riêng mình.",
+    "Album giữ mọi tấm đã chụp, mở trong bảng Tạm nghỉ.",
+    "Giao diện vừa khít mọi cỡ màn hình, kể cả khi phóng to 125%. Cỏ nhìn gần cũng mượt hơn."
+   ]
+  },
   {
    "ver": "1.19.0",
    "title": "Đảo Hẹn",
@@ -119,16 +132,6 @@
     "Máy quay viết lại: đổi góc thì lướt sang, chạy và nhảy êm hơn, trò chuyện có khung hình riêng.",
     "Tuyệt kỹ có nhịp máy lùi lấy đà rồi ập vào. Giữ chuột giữa kéo dọc để nghiêng máy.",
     "Bóng mây trôi trên đồng, dương xỉ trong rừng, hậu cảnh mờ nhẹ và nét mực sạch hơn."
-   ]
-  },
-  {
-   "ver": "1.8.0",
-   "title": "Gió nâng và đèn trời",
-   "date": "24.12.2026",
-   "notes": [
-    "Dù hoa: đang trên không bấm Cách lần nữa để lượn. 64 bông hoa gió sẽ thổi bạn lên cao.",
-    "Phím G: viết lời ước, thả đèn trời. Hai người cùng thả thì hai đèn quấn quýt bay cùng.",
-    "Câu cá có cần, dây, phao và màn giằng co. Đêm vẽ lại với sao dày, trăng soi nước, đom đóm."
    ]
   }
  ]
