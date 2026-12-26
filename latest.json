@@ -1,9 +1,21 @@
 {
  "format": 1,
- "ver": "1.18.0",
- "manifest": "m/1.18.0.json.zst",
- "sha": "97a9164f53c368fbadc75ddd5df82ae43b8f3f8409320bca5f18576d3d9be2bc",
+ "ver": "1.19.0",
+ "manifest": "m/1.19.0.json.zst",
+ "sha": "6742d8c9fabfce1353f91e3693a529b2bfb6d23104e17cf53f7cef23f25e4262",
  "news": [
+  {
+   "ver": "1.19.0",
+   "title": "Đảo Hẹn",
+   "date": "26.12.2026",
+   "notes": [
+    "Bước xuống tám hòn đảo bay: lái thuyền lại gần rồi bấm F. Đi dạo trên cỏ, leo bậc thang lưng trời, nghe suối đổ khỏi mép mây.",
+    "Chỗ ngồi cho hai người: xích đu bên thác, bàn trà nghi ngút khói, và cả cung trăng.",
+    "Ngồi cạnh nhau một lúc, tim bay lên và con dấu trong sổ thành dấu đôi viền vàng.",
+    "Về thì gọi thuyền tới đón, hoặc nhảy khỏi mép rồi lượn dù xuống.",
+    "Tự làm nhiệm vụ khôn hơn: không còn leo vách đuổi quái tới kiệt sức."
+   ]
+  },
   {
    "ver": "1.18.0",
    "title": "Du Hí",
@@ -117,16 +129,6 @@
     "Dù hoa: đang trên không bấm Cách lần nữa để lượn. 64 bông hoa gió sẽ thổi bạn lên cao.",
     "Phím G: viết lời ước, thả đèn trời. Hai người cùng thả thì hai đèn quấn quýt bay cùng.",
     "Câu cá có cần, dây, phao và màn giằng co. Đêm vẽ lại với sao dày, trăng soi nước, đom đóm."
-   ]
-  },
-  {
-   "ver": "1.7.0",
-   "title": "Cài một lần, chơi mãi",
-   "date": "24.12.2026",
-   "notes": [
-    "Màn hình chào mới: vào game, cập nhật và đọc tin ở cùng một chỗ.",
-    "Game tự tìm bản mới. Bấm Cập nhật là game tải phần thay đổi, cài rồi mở lại.",
-    "Nhân vật và cài đặt được giữ nguyên. Bản mới trục trặc thì game tự quay về bản cũ."
    ]
   }
  ]
